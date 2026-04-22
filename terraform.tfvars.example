@@ -1,0 +1,16 @@
+# Copy this file to terraform.tfvars and fill in your credentials.
+# terraform.tfvars is excluded from git via .gitignore.
+
+password = "your_password_here"
+
+# Optional overrides (defaults are set in variables.tf)
+# vm_count              = 2
+# image_os_distro       = "ubuntu"
+# image_os_version      = "22.04"
+# flavor_name           = "Basic-1-2-20"
+# availability_zone     = "GZ1"
+# volume_size           = 10
+# volume_type           = "ceph-ssd"
+# external_network_name = "internet"
+# private_network_cidr  = "192.168.100.0/24"
+# prefix                = "test"
