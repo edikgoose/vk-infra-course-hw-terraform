@@ -1,0 +1,12 @@
+# Terraform state and secrets
+terraform.tfvars
+*.auto.tfvars
+terraform.tfstate
+terraform.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+crash.log
+
+# VK Cloud downloaded files (contain credentials)
+vkcs_provider.tf
+terraform.rc
